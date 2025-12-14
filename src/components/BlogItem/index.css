@@ -1,0 +1,48 @@
+.item-container{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+    justify-content: space-between;
+
+}
+@media screen and (min-width:768px){
+    .item-container{
+            flex-direction: row;
+}
+}
+.item-image{
+    height:200px;
+    width:300px;
+    margin-right: 40px;
+    margin-left: 20px;
+    align-items:flex-start;
+}
+
+.item-info{
+    display:flex;
+    flex-direction: column;
+    height: 300px;
+}
+
+.item-topic{
+    font-size: 12px;
+    font-family: "Roboto";
+    font-weight: bold;
+}
+
+.item-title{
+    font-size: 20px;
+    font-family: "Roboto";
+    font-weight: bold;
+}
+
+.author-info{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.avatar{
+    height: 50px;
+    width: 50px;
+    border-radius: 12px;
+}
